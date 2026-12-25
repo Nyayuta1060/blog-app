@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local database and generated Prisma client
+/.demo-db*/
+/.demo-password
+/src/generated/prisma/
+
+# Course submission
+/課題2/
+
+# Editor backups of environment files
+*.swp
+*.swo
+*.swn
